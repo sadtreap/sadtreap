@@ -13,6 +13,7 @@
 - **Codeforces** — Max Rating: 2604 (International Grandmaster)
 - **Good Bye, BOJ! (2026)** — 2nd Place
 - **Midnight Code Cup (2026)** — Finalist
+- **Krafton AI Hackathon (2026)** — 3rd Place
 - **alphano.kr** (Game AI)
   - Ataxx — 1st Place
   - Domineering — 1st Place
