@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://solved.ac/sadtreap"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=sadtreap" alt="solved.ac"></a>
-  <a href="https://codeforces.com/profile/badtreap"><img src="https://cf.leed.at?id=badtreap" alt="Codeforces"></a>
+  <a href="https://codeforces.com/profile/sadtreap"><img src="https://cf.leed.at?id=sadtreap" alt="Codeforces"></a>
 </p>
 
 ## Highlights
